@@ -1,0 +1,14 @@
+# Ambiente e modelos (reinstaláveis, grandes)
+.venv/
+modelos/
+__pycache__/
+*.pyc
+instalacao.log
+
+# Mídia (grande; os testes geram de novo)
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.mkv
+
