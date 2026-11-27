@@ -116,4 +116,4 @@ Anotar não muda nada: as skills só mudam quando a pessoa pede (seção 6). No 
 
 - Trocar de modelo logo depois do `/clear` não custa nada.
 - Durante a edição, use o modo de permissão automático. Sem ele, cada arquivo pede confirmação.
-- Estas skills não dependem de nada próprio do Claude Code. No Hermes Agent valem os mesmos arquivos (`skills.external_dirs` apontando para `FERR\skills`).
+- Estas skills não dependem de nada próprio de um agente. Valem os mesmos arquivos no Claude Code (`~/.claude/skills`), no Codex (`~/.codex/skills`) e no Hermes Agent (`skills.external_dirs` apontando para `FERR\skills`).

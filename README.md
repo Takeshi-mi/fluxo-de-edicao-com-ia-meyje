@@ -1,6 +1,6 @@
-# Editor com IA · o fluxo de edição de eventos da MEYJE
+# Fluxo de edição com IA · MEYJE
 
-O fluxo de edição de vídeo que a MEYJE usa com o Claude Code para **eventos gravados no celular**: palestras, encontros e workshops que viram reels 9:16, vídeos do YouTube 16:9 e recaps com música, todos do mesmo bruto, com revisão no **Shotcut** (grátis).
+O fluxo de edição de vídeo que a MEYJE usa com agentes de IA (Claude Code ou Codex) para **eventos gravados no celular**: palestras, encontros e workshops que viram reels 9:16, vídeos do YouTube 16:9 e recaps com música, todos do mesmo bruto, com revisão no **Shotcut** (grátis).
 
 Ele foi montado com a skill [meyje-fluxo-de-edicao](https://github.com/Takeshi-mi/meyje-fluxo-de-edicao). Este repositório é o **resultado** da montagem: serve de exemplo pronto e de ponto de partida para quem grava parecido.
 
@@ -33,12 +33,19 @@ O evento passa uma vez por iniciar, preparar e peças. Cada peça passa por cort
 
 ## Para usar no seu computador
 
-1. **Clone** numa pasta de ferramentas, por exemplo `Videos/editor-com-ia`.
+1. **Clone** numa pasta de ferramentas, por exemplo `Videos/fluxo-de-edicao`.
 2. **Ambiente:** FFmpeg, [Shotcut](https://shotcut.org) e um Python 3.11 (via [uv](https://docs.astral.sh/uv/)) com PyTorch, WhisperX, librosa, PySceneDetect e OpenCV. Com placa NVIDIA, instale o PyTorch com CUDA: a transcrição fica muito mais rápida. O `montagem.md` lista as versões testadas e as armadilhas de instalação no Windows.
 3. **Ajuste uma linha:** em `skills/editar/regras-comuns.md`, troque o caminho da pasta de ferramentas (`FERR`) pelo seu. É a única linha que depende da máquina.
-4. **Ligue as skills ao Claude Code:** crie um atalho de cada pasta de `skills/` em `~/.claude/skills/` (junction no Windows, symlink no Mac e no Linux), ou copie as pastas.
+4. **Ligue as skills ao agente:** crie um atalho de cada pasta de `skills/` (junction no Windows, symlink no Mac e no Linux), ou copie as pastas, para a pasta de skills do agente que você usa:
+
+   | Agente | Pasta de skills |
+   | --- | --- |
+   | Claude Code | `~/.claude/skills/` |
+   | Codex | `~/.codex/skills/` |
+
+   As skills não usam nada próprio de um agente; os mesmos arquivos valem nos dois.
 5. **Perfil:** copie `perfis/padrao/` para um perfil com o seu nome e ajuste ao seu gosto.
-6. **Para editar:** crie a pasta do evento com os vídeos em `Brutos/`, abra o Claude Code nela e digite `/editar`.
+6. **Para editar:** crie a pasta do evento com os vídeos em `Brutos/`, abra o agente nela e peça `/editar` (no Codex, `$editar` ou "use a skill editar").
 
 Se o seu jeito de gravar é diferente (outro programa, câmera, vídeo de estúdio), é melhor montar o seu fluxo com a skill [meyje-fluxo-de-edicao](https://github.com/Takeshi-mi/meyje-fluxo-de-edicao) do que adaptar este.
 

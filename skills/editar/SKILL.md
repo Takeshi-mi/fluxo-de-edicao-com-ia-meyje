@@ -13,7 +13,7 @@ Antes de tudo, leia `regras-comuns.md` (nesta pasta), uma vez por sessão. `FERR
 ## /editar
 1. **Sem projeto:** se não existe `_CLAUDE\projeto.json` na pasta atual:
    - se a pasta tem `Brutos\` ou vídeos, o evento ainda não foi iniciado: ofereça a `edit-iniciar`;
-   - se ela não parece pasta de evento (por exemplo, é a pasta de ferramentas ou `Videos\`), pergunte se o Claude Code foi aberto no lugar certo. Explique em uma linha: uma pasta por evento, com os vídeos dentro, e o Claude Code aberto nela.
+   - se ela não parece pasta de evento (por exemplo, é a pasta de ferramentas ou `Videos\`), pergunte se o agente foi aberto no lugar certo. Explique em uma linha: uma pasta por evento, com os vídeos dentro, e o Claude Code aberto nela.
 2. **Status:** rode `PY FERR\scripts\estado.py . status` e mostre de forma curta:
    - as etapas do evento;
    - as peças, com id, formato, tipo e etapa atual;

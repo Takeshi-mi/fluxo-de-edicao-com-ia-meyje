@@ -15,8 +15,8 @@ Prepara a pasta, o estado e o briefing. Não analisa nenhum vídeo: isso é da `
 - **Próximo passo:** `/edit-preparar`
 
 ## Passo a passo
-1. **Conferir a pasta.** O Claude Code está aberto na pasta do evento? O nome deve seguir o padrão `AAAA-MM-DD_Nome`, com vídeos em `Brutos\` ou soltos.
-   - Se for a pasta de ferramentas, `Videos\` ou outra coisa, pergunte se o Claude Code foi aberto no lugar certo.
+1. **Conferir a pasta.** O agente está aberto na pasta do evento? O nome deve seguir o padrão `AAAA-MM-DD_Nome`, com vídeos em `Brutos\` ou soltos.
+   - Se for a pasta de ferramentas, `Videos\` ou outra coisa, pergunte se o agente foi aberto no lugar certo.
    - **Projeto já iniciado** (`_CLAUDE\projeto.json` existe): não sobrescreva nada. Mostre o status e pergunte se é para atualizar o briefing ou os materiais.
    - **Vídeos soltos na raiz:** não mova. Pergunte se a pessoa quer movê-los ela mesma para `Brutos\`, ou se a edição usa os vídeos onde estão. Anote a resposta no estado.
    - **Não precisa separar por celular:** os vídeos vêm misturados do Drive, e a `edit-preparar` descobre o celular pelo próprio arquivo.
